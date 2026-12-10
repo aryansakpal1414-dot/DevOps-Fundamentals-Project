@@ -1,4 +1,3 @@
-
 # DevOps Fundamentals Mini Project
 
 ## Project Title
@@ -26,65 +25,44 @@ This project demonstrates Linux administration, AWS infrastructure setup, websit
 2. Install Git, Apache, Curl and Vim.
 3. Configure Apache web server.
 4. Deploy index.html.
-5. Create Bash automation scripts.
-6. Configure Git repository.
-
-## Bash Scripts
-- health-check.sh
-- apache-monitor.sh
-- backup.sh
-
-## Log Monitoring
-System logs are collected and documented in log-report.txt.
-
-## Folder Structure
-DevOps-Fundamentals-Project/
-- README.md
-- index.html
-- health-check.sh
-- apache-monitor.sh
-- backup.sh
-- log-report.txt
-- Backup/
-- screenshots/
-- documentation/
-
-## Challenges Faced
-- Configuring AWS networking.
-- Connecting to EC2 using SSH.
-- Deploying the website using Apache.
-- Managing Linux file permissions.
-- Creating Bash automation scripts.
-
-## Learning Outcomes
-- Linux Administration
-- AWS Cloud Infrastructure
-- Git and GitHub
-- Bash Scripting
-- Process Management
-- Log Monitoring
-- Website Deployment
 5. Verify the website using the EC2 public IP address.
+6. Create Bash automation scripts.
+7. Initialize the Git repository.
+8. Create a feature branch and merge it into main.
+9. Push the project to GitHub.
 
 ## Bash Scripts
 
-- `health-check.sh`: Displays CPU, memory, disk, logged-in users, running processes, and uptime.
-- `apache-monitor.sh`: Checks Apache status and restarts it if stopped.
-- `backup.sh`: Creates a timestamped compressed backup of website files in the Backup folder.
+### 1. health-check.sh
+Displays CPU usage, memory usage, disk usage, logged-in users, running processes, and server uptime.
+
+### 2. apache-monitor.sh
+Checks whether Apache is running and attempts to restart it if the service stops.
+
+### 3. backup.sh
+Creates a timestamped compressed backup of website files inside the Backup folder.
 
 ## Log Monitoring
 
-The `log-report.txt` file contains:
-- Failed login attempts
-- SSH login activity
-- System errors
-- Warning messages
+The log-report.txt file contains:
+- Failed login attempts.
+- SSH login activity.
+- System errors.
+- Warning messages.
 
 ## Git and GitHub
 
-The project uses Git for version control and GitHub for remote repository hosting. A feature branch is created and merged into the main branch.
+Git is used for version control and GitHub is used for remote repository hosting.
 
-## Folder Structure
+Project Git activities:
+- Initialized the Git repository.
+- Created the main branch.
+- Created a feature branch.
+- Committed project documentation.
+- Merged the feature branch into main.
+- Prepared the project for GitHub upload.
+
+## Project Folder Structure
 
     DevOps-Fundamentals-Project/
     ├── README.md
@@ -96,14 +74,16 @@ The project uses Git for version control and GitHub for remote repository hostin
     ├── Backup/
     ├── screenshots/
     └── documentation/
+        └── implementation-notes.md
 
 ## Challenges Faced
 
 - Configuring AWS networking and security settings.
-- Connecting to the Ubuntu EC2 instance using SSH.
+- Connecting to the Ubuntu EC2 instance.
 - Deploying the website using Apache.
+- Managing Linux file permissions.
 - Creating and testing Bash automation scripts.
-- Managing files and versions using Git.
+- Managing project files using Git.
 
 ## Learning Outcomes
 
@@ -112,9 +92,9 @@ The project uses Git for version control and GitHub for remote repository hostin
 - Apache web server configuration.
 - Git and GitHub version control.
 - Bash scripting and automation.
-- Basic Linux log monitoring.
+- Linux log monitoring.
+- Website deployment on AWS.
 
 ## Conclusion
 
 This project provided practical experience in deploying and managing a cloud-based Linux server using AWS, Apache, Git, GitHub, and Bash scripting.
-
