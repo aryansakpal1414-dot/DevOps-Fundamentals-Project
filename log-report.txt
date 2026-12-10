@@ -1,0 +1,46 @@
+
+========================================
+       LINUX SYSTEM LOG REPORT
+========================================
+
+1. FAILED LOGIN ATTEMPTS
+----------------------------------------
+
+2. SSH LOGIN ACTIVITY
+----------------------------------------
+2026-12-09T06:50:39.269908+00:00 ip-10-0-0-114 sshd-session[11317]: Accepted publickey for ubuntu from 13.239.158.4 port 48148 ssh2: ED25519 SHA256:fSUMPewdBTW7gqngjZogHBwXcDfdSUtZffSqxOFC5FI
+2026-12-09T11:58:05.396027+00:00 ip-10-0-0-114 sshd-session[12606]: Accepted publickey for ubuntu from 13.239.158.5 port 10962 ssh2: ED25519 SHA256:3TyaQOdeYHrYwPUpRVy27MQ1lTP8x5KFqoLvvsmN4Pk
+2026-12-09T12:56:19.216446+00:00 ip-10-0-0-114 sshd-session[13215]: Accepted publickey for ubuntu from 13.239.158.5 port 21214 ssh2: ED25519 SHA256:DwlD7eD2XA63V1HuT4Z2v6d0Jn8STVCAQq0lhMETZfU
+2026-12-09T13:33:41.722050+00:00 ip-10-0-0-114 sshd-session[13711]: Accepted publickey for ubuntu from 13.239.158.5 port 41191 ssh2: ED25519 SHA256:kUQ8sMzC7Cy7dGFD6M0phYHiBlCHvcuUivLTDAvw7K8
+2026-12-09T13:41:21.233676+00:00 ip-10-0-0-114 sshd-session[14388]: Accepted publickey for ubuntu from 106.220.197.227 port 7264 ssh2: RSA SHA256:4+T83hR9XXquMzFbzktrJwl6Cuxj8MPrU5O/YvHc58c
+2026-12-09T14:10:01.634694+00:00 ip-10-0-0-114 sshd-session[15949]: Accepted publickey for ubuntu from 106.220.197.227 port 6968 ssh2: RSA SHA256:4+T83hR9XXquMzFbzktrJwl6Cuxj8MPrU5O/YvHc58c
+2026-12-09T14:29:11.493286+00:00 ip-10-0-0-114 sshd-session[16114]: Accepted publickey for ubuntu from 106.220.197.227 port 7202 ssh2: RSA SHA256:4+T83hR9XXquMzFbzktrJwl6Cuxj8MPrU5O/YvHc58c
+2026-12-09T16:49:41.524278+00:00 ip-10-0-0-114 sshd-session[16701]: Accepted publickey for ubuntu from 13.239.158.5 port 56946 ssh2: ED25519 SHA256:uE8oowF9tXNOgLSSs3KtOXEXyxr+md2NVgyqXSkh7qE
+2026-12-09T17:13:32.370680+00:00 ip-10-0-0-114 sudo: ubuntu : TTY=/dev/pts/0 ; PWD=/home/ubuntu/DevOps-Fundamentals-Project ; USER=root ; COMMAND=/usr/bin/grep -i Accepted /var/log/auth.log
+
+3. SYSTEM ERRORS
+----------------------------------------
+Dec 08 15:42:55 ubuntu kernel: piix4_smbus 0000:00:01.3: SMBus base address uninitialized - upgrade BIOS or use force_addr=0xaddr
+
+4. WARNING MESSAGES
+----------------------------------------
+Dec 08 15:42:57 ubuntu kernel: faux_driver regulatory: Direct firmware load for regulatory.db failed with error -2
+Dec 08 15:43:00 ip-10-0-0-114 (acpid)[751]: acpid.service: Referenced but unset environment variable evaluates to an empty string: OPTIONS
+Dec 08 15:43:00 ip-10-0-0-114 (cron)[755]: cron.service: Referenced but unset environment variable evaluates to an empty string: EXTRA_OPTS
+Dec 08 15:43:01 ip-10-0-0-114 (irqbalance)[765]: irqbalance.service: Referenced but unset environment variable evaluates to an empty string: IRQBALANCE_ARGS
+Dec 08 15:43:01 ip-10-0-0-114 kernel: nvme nvme0: using unchecked data buffer
+Dec 08 15:43:02 ip-10-0-0-114 kernel: kauditd_printk_skb: 169 callbacks suppressed
+Dec 08 15:43:08 ip-10-0-0-114 chronyd[860]: System clock wrong by 1.834508 seconds
+Dec 08 15:43:10 ip-10-0-0-114 chronyd[860]: System clock was stepped by 1.834508 seconds
+Dec 08 15:43:13 ip-10-0-0-114 irqbalance[765]: Cannot change IRQ 63 affinity: Permission denied
+Dec 08 15:43:13 ip-10-0-0-114 irqbalance[765]: IRQ 63 affinity is now unmanaged
+Dec 08 15:43:13 ip-10-0-0-114 irqbalance[765]: Cannot change IRQ 64 affinity: Permission denied
+Dec 08 15:43:13 ip-10-0-0-114 irqbalance[765]: IRQ 64 affinity is now unmanaged
+Dec 08 16:44:41 ip-10-0-0-114 kernel: ena 0000:27:00.0: Type was not set for devlink port.
+Dec 09 06:48:21 ip-10-0-0-114 (cron)[5025]: cron.service: Referenced but unset environment variable evaluates to an empty string: EXTRA_OPTS
+Dec 09 06:48:21 ip-10-0-0-114 (acpid)[5028]: acpid.service: Referenced but unset environment variable evaluates to an empty string: OPTIONS
+Dec 09 06:48:21 ip-10-0-0-114 (irqbalance)[5037]: irqbalance.service: Referenced but unset environment variable evaluates to an empty string: IRQBALANCE_ARGS
+Dec 09 06:48:31 ip-10-0-0-114 irqbalance[5037]: Cannot change IRQ 63 affinity: Permission denied
+Dec 09 06:48:31 ip-10-0-0-114 irqbalance[5037]: IRQ 63 affinity is now unmanaged
+Dec 09 06:48:31 ip-10-0-0-114 irqbalance[5037]: Cannot change IRQ 64 affinity: Permission denied
+Dec 09 06:48:31 ip-10-0-0-114 irqbalance[5037]: IRQ 64 affinity is now unmanaged
