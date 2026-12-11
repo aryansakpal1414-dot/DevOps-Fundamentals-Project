@@ -5,7 +5,7 @@ Cloud-Based Linux Server Deployment with GitHub Version Control and Automation
 
 ## Student Details
 - Student Name: Aryan Sakpal
-- Batch Code: [A53]
+- Batch Code: A53
 - Platform: AWS EC2
 - Operating System: Ubuntu
 
