@@ -30,11 +30,10 @@ This project demonstrates Linux administration, AWS infrastructure setup, websit
 7. Initialize the Git repository.
 8. Create a feature branch and merge it into main.
 9. Push the project to GitHub.
-
-
 ## Commands Used
 
 ### Ubuntu System Commands
+
 ```bash
 sudo apt update
 sudo apt upgrade -y
@@ -45,6 +44,7 @@ vim --version
 ```
 
 ### Apache Commands
+
 ```bash
 sudo systemctl status apache2
 sudo systemctl restart apache2
@@ -52,6 +52,7 @@ sudo systemctl start apache2
 ```
 
 ### Linux Monitoring Commands
+
 ```bash
 top
 free -h
@@ -62,6 +63,7 @@ uptime
 ```
 
 ### Git Commands
+
 ```bash
 git init
 git add .
@@ -74,6 +76,7 @@ git push -u origin main
 ```
 
 ### Bash Script Commands
+
 ```bash
 chmod +x health-check.sh
 chmod +x apache-monitor.sh
