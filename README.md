@@ -5,7 +5,7 @@ Cloud-Based Linux Server Deployment with GitHub Version Control and Automation
 
 ## Student Details
 - Student Name: Aryan Sakpal
-- Batch Code: [Enter Your Batch Code]
+- Batch Code: [A53]
 - Platform: AWS EC2
 - Operating System: Ubuntu
 
@@ -60,7 +60,7 @@ Project Git activities:
 - Created a feature branch.
 - Committed project documentation.
 - Merged the feature branch into main.
-- Prepared the project for GitHub upload.
+- Successfully pushed the project to GitHub.
 
 ## Project Folder Structure
 
